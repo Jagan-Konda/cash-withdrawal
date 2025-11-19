@@ -1,0 +1,13 @@
+.list-container {
+  width: 45%;
+}
+
+.button {
+  background-color: #382f5a;
+  border: 2px solid #c4c4c4;
+  color: #d4d2db;
+  width: 80%;
+  padding: 8px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
